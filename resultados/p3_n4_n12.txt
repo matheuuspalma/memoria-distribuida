@@ -1,0 +1,15 @@
+
+[RAIZ] 12 números; 4 processos MPI.
+
+[RESULTADOS POR PROCESSO]
+  rank 0: dados=[0, 4, 8]; soma parcial=80
+  rank 1: dados=[1, 5, 9]; soma parcial=107
+  rank 2: dados=[2, 6, 10]; soma parcial=140
+  rank 3: dados=[3, 7, 11]; soma parcial=179
+
+[RESULTADO DISTRIBUÍDO] 506
+[CONFERÊNCIA SEQUENCIAL] 506
+[CORRETO?] True
+[TEMPO TOTAL (s)] 0.000191
+[OBS.] Tempo inclui a comunicação MPI e pode variar; não use este exemplo pequeno como benchmark.
+
